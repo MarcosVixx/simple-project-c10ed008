@@ -99,7 +99,7 @@ function Index() {
         <div className="hero-basil hero-basil-one" aria-hidden="true" />
         <div className="hero-basil hero-basil-cluster" aria-hidden="true"><i /><i /><i /><i /><i /></div>
         <div className="hero-pizza-wrap" aria-hidden="true">
-          <img className="hero-pizza" src="https://media-cdn.grubhub.com/image/upload/d_search%3Abrowse-images%3Adefault.jpg/w_1200%2Cq_auto%2Cfl_lossy%2Cdpr_auto%2Cc_fill%2Cf_auto%2Ch_800%2Cg_center/tcdim6jjfplivssmrnqx" alt="" fetchPriority="high" width="800" height="800" />
+          <img className="hero-pizza" src="/images/pizza-artesanal.svg" alt="" fetchPriority="high" width="800" height="800" />
         </div>
         <div className="hero-scroll" aria-hidden="true"><span>Role para descobrir</span><i /></div>
       </section>
