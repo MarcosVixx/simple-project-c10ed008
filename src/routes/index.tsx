@@ -4,7 +4,7 @@ import {
   ArrowRight,
   ArrowUpRight,
   Bike,
-  Clock3,
+  Clock,
   MapPin,
   Menu as MenuIcon,
   MessageCircle,
@@ -274,7 +274,7 @@ function Index() {
             <div><small>TELEFONE / WHATSAPP</small><a href="tel:+5562991922885">(62) 99192-2885</a></div>
           </div>
           <div className="contact-detail">
-            <span className="detail-icon"><Clock3 size={19} /></span>
+            <span className="detail-icon"><Clock size={19} /></span>
             <div><small>HORÁRIOS</small><span>Consulte os horários de funcionamento pelo WhatsApp.</span></div>
           </div>
         </div>
