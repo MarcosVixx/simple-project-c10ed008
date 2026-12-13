@@ -99,7 +99,7 @@ function Index() {
                 <ArrowUpRight size={19} />
               </a>
             ))}
-            <a className="menu-order" href={whatsapp} target="_blank" rel="noreferrer" onClick={closeMenu}>
+            <a className="menu-order" tabIndex={menuOpen ? 0 : -1} href={whatsapp} target="_blank" rel="noreferrer" onClick={closeMenu}>
               Pedir pelo WhatsApp <ArrowRight size={18} />
             </a>
           </nav>
@@ -168,7 +168,7 @@ function Index() {
       <section className="experience-section">
         <div className="experience-image">
           <img
-            src="https://pizzeriaartischocke.de/cf-cgi/families/26608/resource-types/background.png?fit=cover&format=auto&height=1152&quality=90&ts=2025-11-21T07%3A40%3A41&width=2048"
+            src="https://images.pexels.com/photos/16677739/pexels-photo-16677739/free-photo-of-pizza-with-prosciutto-and-arugula.jpeg?auto=compress&dpr=1&h=1200&w=1800"
             alt="Pizza com ingredientes frescos sobre uma bancada escura"
             loading="lazy"
             width="2048"
