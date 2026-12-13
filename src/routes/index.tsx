@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import {
-  ArrowRight, ArrowUpRight, Bike, Check, ChevronDown, Clock, MapPin,
-  Menu as MenuIcon, MessageCircle, PackageCheck, Phone, ShieldCheck,
+  ArrowRight, ArrowUpRight, Bike, ChevronDown, Clock, MapPin,
+  Menu as MenuIcon, MessageCircle, PackageCheck, Phone,
   Star, Utensils, X, Flame, HeartHandshake, Sparkles
 } from "lucide-react";
 
@@ -124,7 +124,7 @@ function Index() {
           <p>Na Sabor De Pizza, o convite é simples: escolher o seu momento, chamar quem importa e aproveitar. Estamos no Residencial Forteville, em Goiânia, prontos para fazer parte da sua próxima refeição.</p>
           <a className="text-link" href={mapUrl} target="_blank" rel="noreferrer">Conheça nossa localização <ArrowUpRight size={16} /></a>
         </div>
-        <div className="intro-stats reveal" id="resultados">
+        <div className="intro-stats reveal">
           <div className="rating-number">4,2<span>/5</span></div>
           <div className="rating-detail"><div className="stars" aria-label="Avaliação 4,2 de 5">{[1, 2, 3, 4, 5].map((star) => <Star key={star} size={15} fill="currentColor" strokeWidth={1.5} />)}</div><span>Com base em 71 avaliações no Google</span></div>
         </div>
@@ -148,7 +148,7 @@ function Index() {
         </div>
       </section>
 
-      <section className="results-section section-shell">
+      <section className="results-section section-shell" id="resultados">
         <div className="section-heading reveal">
           <span className="eyebrow-script">A confiança de quem já pediu</span>
           <h2>Uma história construída<br />a cada experiência.</h2>
