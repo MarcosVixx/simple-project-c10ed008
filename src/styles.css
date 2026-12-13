@@ -601,7 +601,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--color-accent); 
 .review-item:hover { transform: translateY(-5px); }
 .experience-image img { transition: transform 1.2s var(--ease-out-soft); }
 .experience-image:hover img { transform: scale(1.045); }
-@keyframes hero-copy-in { from { opacity: 0; transform: translate3d(0, 28px, 0); } to { opacity: 1; transform: translate3d(0, 0, 0); } }
+@keyframes hero-copy-in { from { opacity: 0; translate: 0 28px; } to { opacity: 1; translate: 0 0; } }
 @keyframes pizza-drift { 0%, 100% { margin-top: 0; } 50% { margin-top: -12px; } }
 @keyframes ingredient-left { from { opacity: 0; translate: -30px 24px; } to { opacity: 1; translate: 0 0; } }
 @keyframes ingredient-right { from { opacity: 0; translate: 30px 22px; } to { opacity: 1; translate: 0 0; } }
