@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+<title id="title">Pizza redonda artesanal</title><desc id="desc">Pizza redonda vista de cima, com borda dourada, queijo, molho, pepperoni, azeitonas e manjericão, isolada em fundo transparente.</desc>
+<defs>
+ <radialGradient id="crust" cx="42%" cy="34%" r="68%"><stop stop-color="#ffe5a0"/><stop offset=".48" stop-color="#e9a94d"/><stop offset=".78" stop-color="#b96527"/><stop offset="1" stop-color="#713719"/></radialGradient>
+ <radialGradient id="cheese" cx="42%" cy="36%" r="65%"><stop stop-color="#fff0ad"/><stop offset=".56" stop-color="#f6ca62"/><stop offset="1" stop-color="#d78a32"/></radialGradient>
+ <radialGradient id="sauce" cx="40%" cy="35%" r="70%"><stop stop-color="#e74a32"/><stop offset=".7" stop-color="#a91f20"/><stop offset="1" stop-color="#751b1d"/></radialGradient>
+ <radialGradient id="pep" cx="35%" cy="28%" r="75%"><stop stop-color="#ef7751"/><stop offset=".35" stop-color="#b93227"/><stop offset="1" stop-color="#641b1c"/></radialGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="18"/><feOffset dy="20"/><feComponentTransfer><feFuncA type="linear" slope=".42"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <clipPath id="pie"><circle cx="450" cy="438" r="360"/></clipPath>
+</defs>
+<g filter="url(#shadow)">
+ <circle cx="450" cy="438" r="390" fill="#5b2c1b" opacity=".85"/>
+ <circle cx="450" cy="428" r="386" fill="url(#crust)" stroke="#f8d18a" stroke-width="8"/>
+ <circle cx="450" cy="428" r="350" fill="#9c4323" opacity=".7"/>
+ <circle cx="450" cy="428" r="340" fill="url(#sauce)"/>
+ <g clip-path="url(#pie)">
+  <circle cx="450" cy="428" r="329" fill="url(#cheese)"/>
+  <path d="M150 300 Q230 220 310 280 T470 250 T680 290 M130 500 Q230 420 310 500 T480 470 T760 520 M260 680 Q330 590 420 660 T620 650" fill="none" stroke="#fff0b0" stroke-width="18" opacity=".48"/>
+  <g fill="url(#pep)" stroke="#8d2921" stroke-width="7">
+   <circle cx="330" cy="250" r="55"/><circle cx="520" cy="220" r="53"/><circle cx="650" cy="360" r="54"/><circle cx="560" cy="540" r="57"/><circle cx="350" cy="600" r="55"/><circle cx="230" cy="430" r="51"/><circle cx="450" cy="420" r="55"/><circle cx="700" cy="550" r="45"/><circle cx="450" cy="710" r="44"/>
+  </g>
+  <g fill="#f7a078" opacity=".55"><circle cx="315" cy="235" r="12"/><circle cx="505" cy="205" r="12"/><circle cx="635" cy="345" r="12"/><circle cx="545" cy="525" r="13"/><circle cx="335" cy="585" r="12"/><circle cx="215" cy="415" r="11"/><circle cx="435" cy="405" r="12"/></g>
+  <g fill="#29251e" stroke="#111" stroke-width="5"><ellipse cx="420" cy="300" rx="23" ry="15"/><ellipse cx="600" cy="430" rx="24" ry="15"/><ellipse cx="285" cy="520" rx="22" ry="15"/><ellipse cx="490" cy="630" rx="24" ry="15"/><ellipse cx="700" cy="260" rx="20" ry="14"/></g>
+  <g fill="#f4e4c3" stroke="#bd8b54" stroke-width="5"><path d="M250 340q-22-45 20-55q42 10 22 55q-20 18-42 0z"/><path d="M580 620q-22-45 20-55q42 10 22 55q-20 18-42 0z"/><path d="M410 530q-22-45 20-55q42 10 22 55q-20 18-42 0z"/></g>
+  <g fill="#34713b" stroke="#17452a" stroke-width="4"><path d="M385 350q-70-90-112-32q32 62 112 32z"/><path d="M540 360q40-95 94-56q-6 68-94 56z"/><path d="M470 585q-70 58-106 7q45-50 106-7z"/><path d="M650 490q55-67 91-20q-35 55-91 20z"/></g>
+  <g fill="#fff4cf" opacity=".8"><circle cx="380" cy="180" r="7"/><circle cx="570" cy="300" r="6"/><circle cx="300" cy="470" r="7"/><circle cx="510" cy="690" r="6"/><circle cx="680" cy="610" r="7"/><circle cx="200" cy="350" r="6"/></g>
+ </g>
+ <circle cx="450" cy="428" r="365" fill="none" stroke="#ffd98c" stroke-width="9" opacity=".7"/>
+</g></svg>
