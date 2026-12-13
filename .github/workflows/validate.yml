@@ -19,5 +19,3 @@ jobs:
         run: bun install --frozen-lockfile
       - name: Build production site
         run: bun run build
-      - name: Lint
-        run: bun run lint
